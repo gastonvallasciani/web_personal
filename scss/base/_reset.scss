@@ -20,6 +20,12 @@ html {
 /* Para que las imagenes ocupen el 100 porciento del contenedor */
 img {
     width: 100%;
+    height: auto;
+}
+
+/* <picture> no debe alterar el layout del <img> que contiene */
+picture {
+    display: contents;
 }
 
 ul {
