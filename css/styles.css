@@ -206,8 +206,15 @@ nav .menu_li_a:hover .menu_li_a_i {
 }
 .homepage_container_section_experience_tittle {
   padding-bottom: 0.5rem;
+  /* Mismo tamaño que tenía como h4 de Bootstrap */
+  font-size: calc(1.275rem + 0.3vw);
+  line-height: 1.2;
   font-weight: 600;
-  font-weight: 600;
+}
+@media (min-width: 1200px) {
+  .homepage_container_section_experience_tittle {
+    font-size: 1.5rem;
+  }
 }
 .homepage_container_section_experience_position {
   padding-bottom: 1rem; /* Espacio entre las experiencias */

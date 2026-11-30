@@ -127,8 +127,13 @@ nav {
             }
             &_tittle {
                 padding-bottom: 0.5rem;
-                font-weight: 600;
+                /* Mismo tamaño que tenía como h4 de Bootstrap */
+                font-size: calc(1.275rem + 0.3vw);
+                line-height: 1.2;
                 @include font_config(null, null, 600, null);
+                @media (min-width: 1200px) {
+                    font-size: 1.5rem;
+                }
             }
             &_position {
                 padding-bottom: 1rem; /* Espacio entre las experiencias */

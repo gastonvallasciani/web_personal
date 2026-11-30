@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://web-personal-pied.vercel.app/sitemap.xml
