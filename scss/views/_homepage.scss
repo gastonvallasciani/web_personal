@@ -24,7 +24,7 @@ nav {
         &_a {
             @include font_config($font_medium, normal, 600, $principal_font_color);
             opacity: 0.9;
-            margin-right: 3rem;
+            margin-right: 2rem;
             line-height: $line_height_small;
             border-bottom: 2px solid #fff;
             transition: all 0.5s ease;

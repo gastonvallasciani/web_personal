@@ -1,0 +1,42 @@
+/*--------------------------------------------------------------------------------*/
+/*------------------------ Skills, experiencia y formación -----------------------*/
+/*--------------------------------------------------------------------------------*/
+.experience_list {
+    list-style: disc;
+    padding-left: 2rem;
+    margin: 1rem 0;
+    li {
+        padding: 0.3rem 0;
+    }
+}
+
+.experience_achievement {
+    margin-top: 1rem;
+}
+
+.education_subtitle {
+    @include font_config($font_xl, normal, 600, null);
+    margin-top: 4rem;
+}
+
+.skills_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.skills_card {
+    border: 0.1rem solid #ddd;
+    border-radius: 1rem;
+    padding: 2rem;
+    &_title {
+        @include font_config($font_large, normal, 600, null);
+        margin-bottom: 1rem;
+    }
+    &_badges {
+        display: flex;
+        flex-wrap: wrap;
+        margin-left: -0.5rem;
+    }
+}

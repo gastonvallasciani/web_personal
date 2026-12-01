@@ -83,7 +83,7 @@ nav .menu_li_a {
   font-weight: 600;
   color: #000;
   opacity: 0.9;
-  margin-right: 3rem;
+  margin-right: 2rem;
   line-height: 2rem;
   border-bottom: 2px solid #fff;
   transition: all 0.5s ease;
@@ -738,6 +738,53 @@ nav .menu_li_a:hover .menu_li_a_i {
 .button_color:hover {
   background-color: rgba(22, 116, 27, 0.8235294118);
   border-color: rgba(8, 146, 15, 0.8235294118);
+}
+
+/*--------------------------------------------------------------------------------*/
+/*------------------------ Skills, experiencia y formación -----------------------*/
+/*--------------------------------------------------------------------------------*/
+.experience_list {
+  list-style: disc;
+  padding-left: 2rem;
+  margin: 1rem 0;
+}
+.experience_list li {
+  padding: 0.3rem 0;
+}
+
+.experience_achievement {
+  margin-top: 1rem;
+}
+
+.education_subtitle {
+  font-size: 2rem;
+  font-style: normal;
+  font-weight: 600;
+  margin-top: 4rem;
+}
+
+.skills_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.skills_card {
+  border: 0.1rem solid #ddd;
+  border-radius: 1rem;
+  padding: 2rem;
+}
+.skills_card_title {
+  font-size: 1.8rem;
+  font-style: normal;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.skills_card_badges {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -0.5rem;
 }
 
 /*# sourceMappingURL=styles.css.map */
